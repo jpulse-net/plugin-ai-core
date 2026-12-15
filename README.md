@@ -1,4 +1,4 @@
-# jPulse Framework / Plugins / AI Core Plugin v1.0.22
+# jPulse Framework / Plugins / AI Core Plugin v1.0.23
 
 AI agent for a jPulse site: tools, turns, quota, HTTP/SSE or WebSocket, `jPulse.ai.panel`, attachments, and propose/apply. Ships as `@jpulse-net/plugin-ai-core` together with `ai-mock` and the `hello-ai` sample.
 
@@ -100,6 +100,7 @@ npx jest plugins/ai-core/webapp/tests/unit/turn-loop.test.js --runInBand
 
 ## Plugin releases
 
+- **1.0.23**, W-289, 2026-12-14: License rewritten as canonical BUSL 1.1: each bundle member ships its own LICENSE file with the verbatim MariaDB Business Source License 1.1 text, a per-plugin Licensed Work parameter, Change Date 2030-01-01 converting to AGPL v3.0 (per version, with the canonical 4-year backstop), and the usage-reporting addendum as additional terms. `package.json` carries SPDX `BUSL-1.1`; `@license` source headers updated. No product change. `ai-mock` and `hello-ai` lockstep.
 - **1.0.22**, W-268, 2026-10-16: A proposal preview taller than 8rem scrolls inside the card; the kind label and Apply/Undo stay outside it. A pasted user message keeps its line breaks. `handle.sourceText(id)` returns one attached source's text; `attachments()` stays metadata. A tool call cut off before it finishes is retried once, then the turn completes with a note. The prompt says an attached spreadsheet is copied by the page, and a table pasted in the message is at most 20 records at the default output cap. `ai-mock` and `hello-ai` lockstep.
 - **1.0.21**, W-267, 2026-10-15: A failed turn that stores no error stays on screen until the user switches conversations or reloads. A limit message names what was hit and says to contact a site admin. A disallowed host names the host. When Max rounds per turn is not saved, `app.conf` `controller.aiAgent.maxRoundsPerTurn` is used if it is a positive number; a saved number, including 8, wins; otherwise the default is 8. `ai-mock` and `hello-ai` lockstep.
 - **1.0.20**, W-264, 2026-10-08: Links to Site Configuration → AI Agent open that tab (`/admin/config.shtml#ai-tab`). The usage page Day/Month switch lines up with the settings button. The empty-usage sentence above the cards is gone; empty tables still say so. A host that is not allowed names that same address. Requires jPulse Framework >= 2.0.12. `ai-mock` and `hello-ai` lockstep.

@@ -1,6 +1,6 @@
 {
     "name": "@jpulse-net/plugin-ai-core",
-    "version": "1.0.22",
+    "version": "1.0.23",
     "type": "module",
     "description": "jPulse AI agent bundle: ai-core, the ai-mock provider, and the hello-ai sample",
     "keywords": [
@@ -10,7 +10,7 @@
         "agent"
     ],
     "author": "jPulse Team <team@jpulse.net>",
-    "license": "BSL-1.1",
+    "license": "BUSL-1.1",
     "repository": {
         "type": "git",
         "url": "git+https://github.com/jpulse-net/plugin-ai-core.git"

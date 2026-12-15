@@ -3,12 +3,12 @@
  * @tagline         Admin tool policy with union-with-reviewed-names
  * @description     A newly added tool is on by default; an explicitly unchecked tool stays off
  * @file            plugins/ai-core/webapp/utils/tools/policy.js
- * @version         1.0.22
- * @release         2026-10-16
+ * @version         1.0.23
+ * @release         2026-12-14
  * @repository      https://github.com/jpulse-net/plugin-ai-core
  * @author          Peter Thoeny, https://twiki.org & https://github.com/peterthoeny/
  * @copyright       2026 Peter Thoeny, https://twiki.org & https://github.com/peterthoeny/
- * @license         BSL 1.1 -- see LICENSE file; for commercial use: team@jpulse.net
+ * @license         BUSL-1.1 -- see LICENSE file; for commercial use: team@jpulse.net
  * @genai           80%, Cursor 3.20, Grok 4.6
  */
 
